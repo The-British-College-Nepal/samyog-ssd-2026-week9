@@ -8,5 +8,5 @@ public class StreamConfig {
     /**
      * Minimum grade threshold for high-scoring students (should be 70).
      */
-    public static final int GRADE_THRESHOLD = 999;
+    public static final int GRADE_THRESHOLD = 70;
 }
