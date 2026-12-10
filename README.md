@@ -3,10 +3,10 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [██████░░░░░░░░░░░░] Step 1 of 3 (Issue #1 Active)
+Progress: [████████████░░░░░░] Step 2 of 3 (Issue #2 Active)
 ```
 
 ---
 
-## 🎯 Current Assignment: Issue #1 (Student Streams + GitHub Project Board)
-Open the **[Issues](../../issues)** tab and follow **Task 1**!
+## 🎉 Issue #1 Closed! Next: Issue #2 (Numeric Streams + `git stash`)
+Sync `main` (`git checkout main && git pull origin main`) and read **Task 2** in the **[Issues](../../issues)** tab!
